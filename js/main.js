@@ -1,5 +1,5 @@
 // Portfolio Romain Weiss : rendu des listes, colonne projets, étude de cas, apparitions.
-import { PROJECTS, QUALITIES } from './data.js?v=7';
+import { PROJECTS, QUALITIES } from './data.js?v=8';
 
 const $ = (s, r = document) => r.querySelector(s);
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
